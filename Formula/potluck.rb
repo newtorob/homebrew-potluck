@@ -6,18 +6,18 @@ class Potluck < Formula
     depends_on arch: :arm64
     depends_on macos: :sequoia
     on_arm do
-      version "0.1.12-rc.2"
-      url "https://github.com/newtorob/potluck-ai/releases/download/cli-v0.1.12-rc.2/potluck-cli-0.1.12-rc.2-darwin-arm64.tar.gz"
-      sha256 "86258b494a4278a53aa09d4e3353744ecfff69b2ad16b5a7524bd9d6811b3102"
+      version "0.1.12"
+      url "https://github.com/newtorob/potluck-ai/releases/download/cli-v0.1.12/potluck-cli-0.1.12-darwin-arm64.tar.gz"
+      sha256 "dddf7dac520abea5a7c5d6d0bd334076bbab89287d834a3fc6b9ff6b6eb05e03"
     end
   end
 
   on_linux do
     depends_on arch: :x86_64
     on_intel do
-      version "0.1.12-rc.2"
-      url "https://github.com/newtorob/potluck-ai/releases/download/cli-v0.1.12-rc.2/potluck-cli-0.1.12-rc.2-linux-x64.tar.gz"
-      sha256 "7e59661ae2ee858d618193369961325dc3ea54ba5f6a8ce20355f4451bdb967f"
+      version "0.1.12"
+      url "https://github.com/newtorob/potluck-ai/releases/download/cli-v0.1.12/potluck-cli-0.1.12-linux-x64.tar.gz"
+      sha256 "cfb1e1323bb30d7e9b7a2c16882cd72d2a30be09223a1e0146a5f671dbbf2ad0"
     end
   end
 
@@ -50,7 +50,7 @@ class Potluck < Formula
       Stop a runtime started by potluck up with potluck down before switching.
       Sign in with potluck login; it opens your browser to approve this terminal.
       The mesh daemon is installed separately; potluck doctor checks its readiness.
-      This package does not enable gateway access, contribution, or network sharing.
+      This package does not enable gateway access or split worker sharing automatically.
     EOS
   end
 
