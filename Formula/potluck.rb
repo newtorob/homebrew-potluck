@@ -6,18 +6,18 @@ class Potluck < Formula
     depends_on arch: :arm64
     depends_on macos: :sequoia
     on_arm do
-      version "0.1.12"
-      url "https://github.com/newtorob/potluck-ai/releases/download/cli-v0.1.12/potluck-cli-0.1.12-darwin-arm64.tar.gz"
-      sha256 "dddf7dac520abea5a7c5d6d0bd334076bbab89287d834a3fc6b9ff6b6eb05e03"
+      version "0.1.13"
+      url "https://github.com/newtorob/potluck-ai/releases/download/cli-v0.1.13/potluck-cli-0.1.13-darwin-arm64.tar.gz"
+      sha256 "77b6d027f7cfca76245c32b21c0e084f600fc6db9d30da441d94d67e6ca95f69"
     end
   end
 
   on_linux do
     depends_on arch: :x86_64
     on_intel do
-      version "0.1.12"
-      url "https://github.com/newtorob/potluck-ai/releases/download/cli-v0.1.12/potluck-cli-0.1.12-linux-x64.tar.gz"
-      sha256 "cfb1e1323bb30d7e9b7a2c16882cd72d2a30be09223a1e0146a5f671dbbf2ad0"
+      version "0.1.13"
+      url "https://github.com/newtorob/potluck-ai/releases/download/cli-v0.1.13/potluck-cli-0.1.13-linux-x64.tar.gz"
+      sha256 "d2f5e8d606be07b7704f89f2d7b6f51cff70b8c64b019258affdf879538f17b5"
     end
   end
 
